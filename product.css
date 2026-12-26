@@ -261,6 +261,12 @@ body {
     border-color: rgba(99, 102, 241, 0.6);
 }
 
+.cta__note {
+    margin-top: 0.9rem;
+    font-size: 0.85rem;
+    color: #9ca3b0;
+}
+
 /* The sibling-product footer: each page points at the other one. */
 .sibling {
     border-top: 1px solid rgba(99, 102, 241, 0.2);

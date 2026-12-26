@@ -9,7 +9,8 @@
             shot: 'screenshots/snippets.webp',
             url: 'https://snippets.eu',
             openLabel: 'Open Snippets',
-            about: '/snippets/'
+            about: '/snippets/',
+            testflight: 'mailto:snippets@bkjems.eu?subject=TestFlight%20access%3A%20Snippets%20for%20iOS&body=Hi%2C%20I%20would%20like%20to%20join%20the%20TestFlight%20for%20the%20Snippets%20iOS%20app.%20Please%20send%20me%20the%20invite%20link.'
         },
         {
             id: 'tasks',
@@ -19,7 +20,8 @@
             description: 'A to-do list that lives in your knowledge base instead of beside it. A task is a snippet with a tag: the date is a tag, done is a tag, and the steps are the bullet points in the body — so the web app, the terminal and an AI client all handle one without being taught a new object. Set yourself a reminder, or hand the task to an agent: it reads the request, loads the snippets your tags point at, does the work and writes the result back into the task. Same library, same tags, same interface as Snippets.',
             url: 'https://snippets.eu/app/tasks',
             openLabel: 'Open Tasks',
-            about: '/tasks/'
+            about: '/tasks/',
+            testflight: 'mailto:snippets@bkjems.eu?subject=TestFlight%20access%3A%20Tasks%20for%20iOS&body=Hi%2C%20I%20would%20like%20to%20join%20the%20TestFlight%20for%20the%20Tasks%20iOS%20app.%20Please%20send%20me%20the%20invite%20link.'
         },
         {
             id: 'glyphclock',
@@ -51,6 +53,7 @@
     var modalDesc = document.getElementById('project-modal-desc');
     var modalLink = document.getElementById('project-modal-link');
     var modalAbout = document.getElementById('project-modal-about');
+    var modalTestflight = document.getElementById('project-modal-testflight');
     var lastFocused = null;
 
     function openModal(project) {
@@ -84,6 +87,10 @@
         } else {
             modalAbout.hidden = true;
         }
+
+        // A mailto: asking for access; the invite link goes out in the reply.
+        modalTestflight.hidden = !project.testflight;
+        if (project.testflight) modalTestflight.href = project.testflight;
 
         modal.hidden = false;
         modal.querySelector('.project-modal__close').focus();
