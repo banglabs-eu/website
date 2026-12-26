@@ -207,7 +207,7 @@
             sv: 'Sidan hittades inte \u2014 Bang Labs'
         },
         'meta.description': {
-            en: 'Independent digital lab. Exploring ideas in code. Software for thought, time, and play.',
+            en: 'Bang Labs is an independent digital lab building software for thought, time, and play: Snippets, Tasks, GlyphClock and a set of smaller experiments.',
             bg: 'Независима дигитална лаборатория. Изследване на идеи в код. Софтуер за мисъл, време и игра.',
             hr: 'Neovisni digitalni laboratorij. Istraživanje ideja u kodu. Softver za razmišljanje, vrijeme i igru.',
             cs: 'Nezávislá digitální laboratoř. Zkoumání nápadů v kódu. Software pro myšlení, čas a hru.',
@@ -233,7 +233,7 @@
             sv: 'Oberoende digitalt labb. Utforskar idéer i kod. Mjukvara för tanke, tid och lek.'
         },
         'og.description': {
-            en: 'Independent digital lab. Exploring ideas in code. Software for thought, time, and play.',
+            en: 'Bang Labs is an independent digital lab building software for thought, time, and play: Snippets, Tasks, GlyphClock and a set of smaller experiments.',
             bg: 'Независима дигитална лаборатория. Изследване на идеи в код. Софтуер за мисъл, време и игра.',
             hr: 'Neovisni digitalni laboratorij. Istraživanje ideja u kodu. Softver za razmišljanje, vrijeme i igru.',
             cs: 'Nezávislá digitální laboratoř. Zkoumání nápadů v kódu. Software pro myšlení, čas a hru.',

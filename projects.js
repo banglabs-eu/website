@@ -22,42 +22,6 @@
             about: '/tasks/'
         },
         {
-            id: 'branchess',
-            icon: '{♗}',
-            name: 'Branchess',
-            blurb: 'Chess study tool with a branching game tree.',
-            description: 'Explore opening variations, annotate moves, and analyze positions with Stockfish 18 running at full strength in your browser. 171 built-in openings with master-game statistics, Syzygy endgame tablebases, and Lichess game/study import — free, and it runs entirely client-side.',
-            shot: 'screenshots/branchess.webp',
-            url: 'https://branchess.bang-labs.eu'
-        },
-        {
-            id: 'finance',
-            icon: '{€}',
-            name: 'Finance',
-            blurb: 'A Vink-style value-creation analysis walkthrough.',
-            description: 'Type in any company’s income statement and balance sheet and every metric — ROIC, EVA, free cash flow, DuPont, debt ratios — recomputes live as you go. Four steps: collect data, see trends, judge performance and health, and arrive at a football-field valuation with a buy/hold/avoid verdict.',
-            shot: 'screenshots/finance.webp',
-            url: 'https://finance.bang-labs.eu'
-        },
-        {
-            id: 'presence',
-            icon: '{P}',
-            name: 'Presence',
-            blurb: 'Know what to do, right now, right here.',
-            description: 'A context-aware activity recommender: senses the time, place, and day type; scores candidates by priority, habit, and energy; and recommends what’s next — with reasons you can actually see, not a black box.',
-            shot: 'screenshots/presence.webp',
-            url: 'https://presence.bang-labs.eu'
-        },
-        {
-            id: 'polyglot',
-            icon: '{7}',
-            name: 'Polyglot',
-            blurb: 'Feel the grammar of seven languages, one puzzle at a time.',
-            description: 'Drag scrambled, colour-coded word tiles into the correct order for English, Danish, German, Spanish, French, Polish, or Japanese — and watch where each language parks its verb, adverb, or negation. Grammar puzzles across 8 lessons plus a vocabulary mode, each solve revealing the underlying structural rule and a literal gloss.',
-            shot: 'screenshots/polyglot.webp',
-            url: 'https://polyglot.bang-labs.eu'
-        },
-        {
             id: 'glyphclock',
             icon: '{G}',
             name: 'GlyphClock',
@@ -65,16 +29,6 @@
             description: 'The day is divided into 16 blocks of 90 minutes, each shown as a unique emoji glyph — one, two, or three copies mark the 30-minute phase within it. The time is the same everywhere in the world, but what each glyph means becomes personal. Set a focus text that stays visible beneath the clock.',
             shot: 'screenshots/glyphclock.webp',
             url: 'https://glyphclock.bang-labs.eu'
-        },
-        {
-            id: 'planners',
-            icon: '{✎}',
-            name: 'Planners',
-            blurb: 'Print the day you plan.',
-            description: 'Paper day planners laid out in GlyphClock blocks instead of clock hours — for one person, for two with a shared column, or folded into a pocket-sized booklet — with every glyph placed for your own time zone. A week or month on one sheet, every day as large as it fits. Plus a four-month calendar with Danish holidays, sky events, your own dates and any calendar you export as .ics. Everything is drawn in your browser; nothing you enter leaves it.',
-            shot: 'screenshots/planners.webp',
-            url: '/planners/',
-            openLabel: 'Open Planners'
         }
     ];
 
@@ -142,14 +96,17 @@
         if (lastFocused) lastFocused.focus();
     }
 
+    // The pills are plain links in index.html, so crawlers (and anyone without
+    // JavaScript) can follow them; here a click opens the modal instead.
     PROJECTS.forEach(function (project) {
-        var pill = document.createElement('button');
-        pill.type = 'button';
-        pill.innerHTML =
-            '<span class="project-pill__icon">' + project.icon + '</span>' +
-            '<span>' + project.name + '</span>';
-        pill.addEventListener('click', function () { openModal(project); });
-        grid.appendChild(pill);
+        var pill = grid.querySelector('[data-project="' + project.id + '"]');
+        if (!pill) return;
+        pill.addEventListener('click', function (e) {
+            // Ctrl/Cmd/Shift-click still opens the link itself.
+            if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+            e.preventDefault();
+            openModal(project);
+        });
     });
 
     modal.addEventListener('click', function (e) {

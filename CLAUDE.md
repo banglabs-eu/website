@@ -16,11 +16,15 @@ Landing page website for Bang Labs (bang-labs.eu / bang-labs.com) — an indepen
 ## File Structure
 
 - `index.html` — Landing page with gradient heading, tagline, project pills and the project modal
-- `error.html` — Custom 404 error page
+- `404.html` — Custom 404 page. GitHub Pages only serves it under this name, and
+  at any depth, so its asset paths must start with `/`
 - `snippets/index.html` — What Snippets is: the product page for `snippets.eu`
 - `tasks/index.html` — What Tasks is. Tasks has no domain of its own — it is a
   view inside the Snippets app (`snippets.eu/app/tasks`), so its only marketing
   surface is this page
+- `experiments/index.html` — Every project other than Snippets, Tasks and
+  GlyphClock, which are the only ones on the main page (owner, 2026-12-26). Plain
+  HTML, no modal: a new project goes here, as a section and an `ItemList` line
 - `style.css` — Shared base styles (reset, dark theme, background glows, canvas,
   container with reveal animation) **and** the project-modal styles. Sets
   `overflow: hidden` on `body`, which the product pages override
@@ -59,3 +63,10 @@ Landing page website for Bang Labs (bang-labs.eu / bang-labs.com) — an indepen
 
 - Open Graph meta tags, structured data (JSON-LD Organization), robots.txt, and sitemap.xml are in place
 - Canonical domain is `bang-labs.eu`
+- The project pills are plain links in `index.html`; `projects.js` turns a click
+  into the modal. A main-page project needs its link there, a `projects.js` entry
+  and a line in the page's `ItemList` JSON-LD
+- `i18n.js` overwrites the home page's title and descriptions, for English too:
+  change its `en` strings together with `index.html`
+- `sitemap.xml` lists only pages on `bang-labs.eu` itself; subdomains need their own
+- `og.png` (1200×630) is the link preview for every page

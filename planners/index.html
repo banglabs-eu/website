@@ -3,17 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Planners — Print the day you plan</title>
+    <title>Printable day planners and calendar — Print the day you plan</title>
     <meta name="description" content="Printable day planners on GlyphClock time and a four-month wall calendar, generated in your browser for your own time zone and dates.">
     <link rel="canonical" href="https://bang-labs.eu/planners/">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Planners — Print the day you plan">
+    <meta property="og:title" content="Printable day planners and calendar — Print the day you plan">
     <meta property="og:description" content="Printable day planners on GlyphClock time and a four-month calendar, generated in your browser.">
     <meta property="og:url" content="https://bang-labs.eu/planners/">
     <meta property="og:site_name" content="Bang Labs">
     <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://bang-labs.eu/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Bang Labs — software for thought, time, and play">
+    <meta name="twitter:card" content="summary_large_image">
 
     <meta name="robots" content="index, follow">
     <meta name="author" content="Bang Labs">
@@ -26,6 +31,20 @@
 <body data-page="planners">
     <div class="bg-glow bg-glow--1"></div>
     <div class="bg-glow bg-glow--2"></div>
-    <div id="root"></div>
+    <!-- What the page is, for crawlers and before the script loads; React replaces it. -->
+    <div id="root">
+        <main class="page page--tool">
+            <a class="page__home" href="/">&#8592; Bang Labs</a>
+            <header class="mast">
+                <span class="mast__mark">{✎}</span>
+                <h1 class="mast__slogan">Print the day you plan.</h1>
+                <p class="mast__lede">
+                    Paper planners built around GlyphClock time, and a four-month
+                    calendar with holidays, sky events and your own dates. Generated
+                    in your browser — nothing you enter leaves it.
+                </p>
+            </header>
+        </main>
+    </div>
 </body>
 </html>

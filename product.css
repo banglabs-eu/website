@@ -1,6 +1,6 @@
-/* Shared styles for the long-form product pages (/snippets/, /tasks/).
+/* Shared styles for the long-form pages (/snippets/, /tasks/, /experiments/).
    style.css is the hero's stylesheet — it sets `overflow: hidden` on body,
-   because index.html and error.html are single-viewport pages that must never
+   because index.html and 404.html are single-viewport pages that must never
    scroll. These pages do scroll, so they load style.css for the tokens, the
    background glows and the reset, then override what the hero assumed. */
 
@@ -119,6 +119,16 @@ body {
 }
 
 .section a:hover { text-decoration-color: #6366f1; }
+
+/* A project's screenshot (/experiments/) */
+.section__shot {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 1.25rem;
+    border: 1px solid rgba(99, 102, 241, 0.2);
+    border-radius: 12px;
+}
 
 /* Feature cards */
 .cards {

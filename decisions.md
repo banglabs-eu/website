@@ -152,3 +152,9 @@ are slivers: a full week is a 2×4 portrait grid with a Notes box in the eighth
 slot (owner's call), and part of a week flows into the best-fitting grid. Span is capped at 62 days; beyond that,
 boxes get too small to write in. The writing lines and cell edges are real
 elements, not CSS gradients: Chrome dropped the gradient lines when printing to PDF.
+
+## 2026-12-26 — Main page shows Snippets, Tasks and GlyphClock; the rest is at `/experiments/`
+Owner's call. The other projects moved out of `projects.js` onto a plain page with
+their descriptions as text, rather than behind a second modal, so search engines
+can read them. The project pills are now links that `projects.js` turns into the
+modal, for the same reason.

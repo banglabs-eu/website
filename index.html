@@ -4,20 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bang-Labs.eu — Independent Digital Lab</title>
-    <meta name="description" content="Independent digital lab. Exploring ideas in code. Software for thought, time, and play.">
+    <meta name="description" content="Bang Labs is an independent digital lab building software for thought, time, and play: Snippets, Tasks, GlyphClock and a set of smaller experiments.">
     <link rel="canonical" href="https://bang-labs.eu/">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Bang-Labs.eu — Independent Digital Lab">
-    <meta property="og:description" content="Independent digital lab. Exploring ideas in code. Software for thought, time, and play.">
+    <meta property="og:description" content="Bang Labs is an independent digital lab building software for thought, time, and play: Snippets, Tasks, GlyphClock and a set of smaller experiments.">
     <meta property="og:url" content="https://bang-labs.eu/">
     <meta property="og:site_name" content="Bang Labs">
     <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://bang-labs.eu/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Bang Labs — software for thought, time, and play">
+    <meta name="twitter:card" content="summary_large_image">
 
     <!-- SEO -->
     <meta name="robots" content="index, follow">
-    <meta name="keywords" content="Bang Labs, independent digital lab, bang-labs.eu, Snippets, Tasks, Branchess, Finance, Presence, Polyglot, GlyphClock, context-aware activity recommender">
     <meta name="author" content="Bang Labs">
     <meta name="theme-color" content="#0a0a0f">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -27,14 +31,63 @@
     {
         "@context": "https://schema.org",
         "@type": "Organization",
+        "@id": "https://bang-labs.eu/#organization",
         "name": "Bang Labs",
-        "url": "https://bang-labs.eu",
-        "description": "Independent digital lab. Exploring ideas in code. Software for thought, time, and play.",
+        "url": "https://bang-labs.eu/",
+        "logo": "https://bang-labs.eu/favicon.svg",
+        "description": "Bang Labs is an independent digital lab building software for thought, time, and play: Snippets, Tasks, GlyphClock and a set of smaller experiments.",
         "sameAs": [
             "https://github.com/banglabs-eu/",
-            "https://www.linkedin.com/in/akjems/",
-            "https://presence.bang-labs.eu",
-            "https://branchess.bang-labs.eu"
+            "https://www.linkedin.com/in/akjems/"
+        ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Bang Labs",
+        "alternateName": "Bang-Labs.eu",
+        "url": "https://bang-labs.eu/",
+        "publisher": {
+            "@id": "https://bang-labs.eu/#organization"
+        }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Bang Labs projects",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Snippets",
+                "description": "Snippet everything you know.",
+                "url": "https://bang-labs.eu/snippets/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Tasks",
+                "description": "Tasks everything you do.",
+                "url": "https://bang-labs.eu/tasks/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "GlyphClock",
+                "description": "A slower rhythm for the day.",
+                "url": "https://glyphclock.bang-labs.eu"
+            },
+            {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Experiments",
+                "description": "Smaller projects from the lab.",
+                "url": "https://bang-labs.eu/experiments/"
+            }
         ]
     }
     </script>
@@ -178,7 +231,12 @@
                 <span data-i18n="tagline.line2">Exploring ideas in code.</span><br>
                 <span data-i18n="tagline.line3">Software for thought, time, and play.</span>
             </p>
-            <div class="links" id="project-links"></div>
+            <div class="links" id="project-links">
+                <a href="/snippets/" data-project="snippets" title="Snippet everything you know."><span class="project-pill__icon">{S}</span><span>Snippets</span></a>
+                <a href="/tasks/" data-project="tasks" title="Tasks everything you do."><span class="project-pill__icon">{T}</span><span>Tasks</span></a>
+                <a href="https://glyphclock.bang-labs.eu" data-project="glyphclock" title="A slower rhythm for the day."><span class="project-pill__icon">{G}</span><span>GlyphClock</span></a>
+                <a href="/experiments/" title="Smaller projects from the lab."><span class="project-pill__icon">{+}</span><span>Experiments</span></a>
+            </div>
             <div class="links" style="margin-top: 0.75rem;">
                 <a href="https://github.com/banglabs-eu/" target="_blank" rel="noopener">
                     <svg viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.63 7.63 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
