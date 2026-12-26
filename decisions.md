@@ -158,3 +158,13 @@ Owner's call. The other projects moved out of `projects.js` onto a plain page wi
 their descriptions as text, rather than behind a second modal, so search engines
 can read them. The project pills are now links that `projects.js` turns into the
 modal, for the same reason.
+
+## 2026-12-26 — Glows are gradients, not blurred discs; experiments open in the same tab
+The owner reported a slow first load and a return button that did not work on the
+experiments.
+- **Load**: the server was fast; painting was not. `.bg-glow` used
+  `filter: blur(120px)`, re-rendered under the particles and the heading's
+  animation. It is now a `radial-gradient` with the same falloff. The hero also
+  waited 0.3s before a 0.6s fade-in; it now fades in at once, in 0.3s.
+- **Return**: links on `/experiments/` had `target="_blank"`, so the browser's
+  Back button had no history to go back to. They now open in the same tab.

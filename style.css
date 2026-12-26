@@ -20,26 +20,32 @@ body {
     justify-content: center;
 }
 
+/* Gradients shaped like a 600px disc under blur(120px). A real blur filter is
+   re-rendered while anything above it animates, which made the page load slowly. */
 .bg-glow {
     position: fixed;
-    width: 600px;
-    height: 600px;
-    border-radius: 50%;
-    filter: blur(120px);
+    width: 1200px;
+    height: 1200px;
     opacity: 0.15;
     pointer-events: none;
 }
 
 .bg-glow--1 {
-    top: -200px;
-    left: -100px;
-    background: #6366f1;
+    top: -500px;
+    left: -400px;
+    background: radial-gradient(closest-side,
+        rgba(99, 102, 241, 0.96), rgba(99, 102, 241, 0.85) 25%, rgba(99, 102, 241, 0.66) 37.5%,
+        rgba(99, 102, 241, 0.44) 50%, rgba(99, 102, 241, 0.23) 62.5%, rgba(99, 102, 241, 0.1) 75%,
+        rgba(99, 102, 241, 0.025) 87.5%, rgba(99, 102, 241, 0));
 }
 
 .bg-glow--2 {
-    bottom: -200px;
-    right: -100px;
-    background: #06b6d4;
+    bottom: -500px;
+    right: -400px;
+    background: radial-gradient(closest-side,
+        rgba(6, 182, 212, 0.96), rgba(6, 182, 212, 0.85) 25%, rgba(6, 182, 212, 0.66) 37.5%,
+        rgba(6, 182, 212, 0.44) 50%, rgba(6, 182, 212, 0.23) 62.5%, rgba(6, 182, 212, 0.1) 75%,
+        rgba(6, 182, 212, 0.025) 87.5%, rgba(6, 182, 212, 0));
 }
 
 canvas#bang {
@@ -59,7 +65,7 @@ canvas#bang {
     max-width: 600px;
     opacity: 0;
     transform: scale(0.85);
-    animation: reveal 0.6s ease-out 0.3s forwards;
+    animation: reveal 0.3s ease-out forwards;
 }
 
 @keyframes reveal {
