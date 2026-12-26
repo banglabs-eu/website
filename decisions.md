@@ -168,3 +168,8 @@ experiments.
   waited 0.3s before a 0.6s fade-in; it now fades in at once, in 0.3s.
 - **Return**: links on `/experiments/` had `target="_blank"`, so the browser's
   Back button had no history to go back to. They now open in the same tab.
+
+## 2026-12-26 — MAVLOC is on `/experiments/` without a link
+Its address, `music.bang-labs.eu`, has no DNS record yet, so the section says it is
+in development instead of offering a button that fails. When it goes live, swap the
+note for the usual button and point its `ItemList` URL there. No screenshot yet.
