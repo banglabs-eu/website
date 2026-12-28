@@ -173,3 +173,9 @@ experiments.
 Its address, `music.bang-labs.eu`, has no DNS record yet, so the section says it is
 in development instead of offering a button that fails. When it goes live, swap the
 note for the usual button and point its `ItemList` URL there. No screenshot yet.
+
+## 2026-12-28 — The tagline says the work is made with AI
+Owner wants the use of AI disclosed on the main page. "Ideas made real with AI."
+was chosen over "Exploring AI" and "Using AI as a tool" because it says the
+projects themselves are made with AI; "Exploring AI" reads as AI being the subject.
+It is the last tagline line (`tagline.line4`), translated like the others.
