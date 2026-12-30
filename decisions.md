@@ -179,3 +179,7 @@ Owner wants the use of AI disclosed on the main page. "Ideas made real with AI."
 was chosen over "Exploring AI" and "Using AI as a tool" because it says the
 projects themselves are made with AI; "Exploring AI" reads as AI being the subject.
 It is the last tagline line (`tagline.line4`), translated like the others.
+
+## 2026-12-30 — MAVLOC has a site, and a link
+`mavloc.bang-labs.eu` explains the app (repo `website.mavloc`, served by a Cloudflare Worker),
+so `/experiments/` links there now. The app itself is still in internal testing.
