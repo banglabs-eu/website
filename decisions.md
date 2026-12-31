@@ -183,3 +183,6 @@ It is the last tagline line (`tagline.line4`), translated like the others.
 ## 2026-12-30 — MAVLOC has a site, and a link
 `mavloc.bang-labs.eu` explains the app (repo `website.mavloc`, served by a Cloudflare Worker),
 so `/experiments/` links there now. The app itself is still in internal testing.
+
+## 2026-12-31 — Written Mavloc
+The app is written "Mavloc", not in capitals (owner): Siri spelled the capitals out letter by letter.
