@@ -186,3 +186,8 @@ so `/experiments/` links there now. The app itself is still in internal testing.
 
 ## 2026-12-31 — Written Mavloc
 The app is written "Mavloc", not in capitals (owner): Siri spelled the capitals out letter by letter.
+
+## 2027-01-01 — Alice is on `/experiments/` without a link
+Alice is a personal project without a public version, so the section says that and has
+no button. The screenshot is the real web app started with its stand-ins
+(`ALICE_FAKE=1`), with the stand-ins' "Snippets can't be reached" line hidden.
